@@ -1,0 +1,113 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-fcdf5d16-dec9-462f-946a-8b0b79ea6927",
+      "id": "c2ab4601-e5c1-48d2-a816-27d0a4ffeca7-922168",
+      "language": "en",
+      "date": "2026-11-20T12:37:48Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "bfcd6765-a852-4f82-8464-4fc97d59cee0",
+        "title": "CA18612 - Hopwood Hall College - Provision of Grounds Maintenance Services",
+        "description": "Hopwood Hall College is looking for a supplier for provision of Grounds Maintenance Services. For more information, please review tender documents. \r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18612.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiquote.com then register and quote CA18612 as the reason for registration. \r\n\r\n Any queries please contact MultiQuote on 020 3920 8054.",
+        "datePublished": "2026-11-20T12:37:48Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "77314000",
+          "description": "Grounds maintenance services"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "M24 6XH"
+              },
+              {
+                "countryName": "British Oversea Territories"
+              },
+              {
+                "countryName": "Channel Islands"
+              },
+              {
+                "countryName": "Europe"
+              },
+              {
+                "countryName": "Isle of Man"
+              },
+              {
+                "countryName": "Rest of the World"
+              },
+              {
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 425000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure",
+        "tenderPeriod": {
+          "endDate": "2026-12-18T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-03-08T00:00:00Z",
+          "endDate": "2030-03-07T23:59:59Z"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/c2ab4601-e5c1-48d2-a816-27d0a4ffeca7",
+            "datePublished": "2026-11-20T12:37:48Z",
+            "format": "text/html",
+            "language": "en"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-82846",
+          "name": "Hopwood Hall College",
+          "identifier": {
+            "legalName": "Hopwood Hall College"
+          },
+          "address": {
+            "streetAddress": "Rochdale Campus, St Mary's Gate",
+            "locality": "Rochdale",
+            "postalCode": "M24 6XH",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "name": "Natalia Piecyk",
+            "email": "support@multiquote.com",
+            "telephone": "0151 482 9230"
+          },
+          "details": {
+            "url": "https://suppliers.multiquote.com"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-82846",
+        "name": "Hopwood Hall College"
+      }
+    }
+  ]
+}

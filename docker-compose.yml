@@ -1,0 +1,39 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-businessmatch}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-businessmatch}
+      POSTGRES_DB: ${POSTGRES_DB:-businessmatch}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-businessmatch}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://businessmatch:businessmatch@db:5432/businessmatch}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "7860:7860"
+    volumes:
+      - ./:/home/user/app
+      # Keep the image's built SPA assets; the host repo doesn't have
+      # frontend/dist unless you've run `npm run build` locally too.
+      - /home/user/app/frontend/dist
+
+volumes:
+  pgdata:

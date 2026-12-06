@@ -1,0 +1,103 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-37bf07e8-baee-4859-a645-531ee61b17e7",
+      "id": "632a0d86-b169-4413-b1ca-69d04a5d0ac5-923376",
+      "language": "en",
+      "date": "2026-12-03T14:50:03Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "BIP1092009759",
+        "title": "GB-Middlesbrough: Curriculum Management System",
+        "description": "Teesside University requires a CMS cloud-based system to manage its academic courses. A system must support the design, development, modification, management, quality assurance, governance and delivery of taught courses and modules. The system must be configurable and structured to provide guidance to staff, direction of processes, help to increase efficiency and will improve institutional data quality. A CMS should support the lifecycle of a course, delivering a transparent workflow, recording and managing accurate data as a central repository of all taught provision and be able to support reporting and analytics of curriculum structures.  In addition the software supplier should demonstrate whether it can also provide timetabling, work load planning and student attendance systems should the University wish to adopt these packages in future.\r\n\r\nAdditional information: The contracting authority considers that this contract may be suitable for economic operators that are small or medium enterprises (SMEs). However, any selection of tenderers will be based solely on the criteria set out for the procurement.",
+        "datePublished": "2026-12-03T14:50:03Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "48000000",
+          "description": "Software package and information systems"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "region": "North East",
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "minValue": {
+          "amount": 500000,
+          "currency": "GBP"
+        },
+        "value": {
+          "amount": 1000000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure",
+        "tenderPeriod": {
+          "endDate": "2027-01-15T17:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-04-18T00:00:00+01:00",
+          "endDate": "2036-04-17T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/632a0d86-b169-4413-b1ca-69d04a5d0ac5",
+            "datePublished": "2026-12-03T14:50:03Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "2",
+            "documentType": "tenderNotice",
+            "description": "Please follow this link to view the notice.",
+            "url": "https://www.delta-esourcing.com/tenders/UK-GB-Middlesbrough:-Curriculum-Management-System/A6944YXN62"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-68638",
+          "name": "Teesside University",
+          "identifier": {
+            "legalName": "Teesside University"
+          },
+          "address": {
+            "streetAddress": "Borough Road",
+            "locality": "Middlesbrough",
+            "postalCode": "TS1 3BA",
+            "countryName": "UK"
+          },
+          "contactPoint": {
+            "name": "procurement team",
+            "email": "tenders@tees.ac.uk",
+            "telephone": "+441642342166"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-68638",
+        "name": "Teesside University"
+      }
+    }
+  ]
+}

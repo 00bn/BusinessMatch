@@ -1,0 +1,100 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-7f43d66c-1231-4fe9-8574-5b3f06fc5aca",
+      "id": "d311c7b6-087f-4e73-86ba-2416fb4cbf86-922632",
+      "language": "en",
+      "date": "2026-11-27T14:48:12Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "TD2431",
+        "title": "TD2431 - For the Provision of a Domestic Abuse Service",
+        "description": "Derby City Council is seeking to appoint domestic abuse safe accommodation and support for people experiencing domestic abuse. The Domestic Abuse Safe Accommodation Refuge Service will deliver safe accommodation to people who are fleeing current or recent domestic abuse.\r\n \r\nDerby City Council are seeking to procure a communal refuge with at least 17 adult bed spaces, alongside a minimum of 8 units of self-contained accommodation (increasing to 12 in year 2), of which 5 should be capable of accommodating families (increasing to 8 in year 2). At least one self-contained unit should be adapted to meet the needs of a wheelchair user. The communal refuge should have a variety of single rooms and family rooms, with a minimum of 15 children's bedspaces. The self-contained accommodation should be a mix of two and three bedroomed properties and should be accessible 24/7. The accommodation should have the ability to flex quickly to meet varying needs and family sizes, thus not preventing any barriers to rapid accessibility.\r\n \r\nIn the communal refuge the shared areas should be designed in consultation with the people who will be using them. They should be fully accessible to people accommodated on site without restrictions, and should offer a variety of uses including, group sessions, opportunities for quiet reflection, and peer to peer support.\r\n \r\nFurther details can be found in Part Three Specification",
+        "datePublished": "2026-11-27T14:48:12Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "85310000",
+          "description": "Social work services"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "region": "East Midlands",
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 2210000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure (above threshold)",
+        "tenderPeriod": {
+          "endDate": "2027-01-11T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-04-01T00:00:00+01:00",
+          "endDate": "2029-03-31T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": false,
+          "vcse": false
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/d311c7b6-087f-4e73-86ba-2416fb4cbf86",
+            "datePublished": "2026-11-27T14:48:12Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "2",
+            "documentType": "submissionDocuments",
+            "description": "Please note suppliers wishing to express interest and obtain the documentation must do so by 17:00pm on Thursday 10th December 2026. It is recommended that you express interest and obtain the documentation well before this time to allow sufficient time to prepare and submit a bid.\r\n\r\nThe deadline to submit clarification questions is 17:00pm on Thursday 10th December 2026.\r\n\r\nThe deadline for returns is 12:00 noon on Monday 11th January 2027.\r\n\r\nDocuments are available at https://www.sourceeastmidlands.org/\r\n\r\n\r\nPlease search for TD2431.\r\n\r\nPlease note: we will only accept expressions of interest through the e-tendering system.",
+            "url": "https://www.sourceeastmidlands.org/"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-LAE-DER",
+          "name": "DERBY CITY COUNCIL",
+          "identifier": {
+            "legalName": "DERBY CITY COUNCIL",
+            "scheme": "GB-LAE",
+            "id": "DER"
+          },
+          "address": {
+            "streetAddress": "Corporation Street",
+            "locality": "Derby",
+            "postalCode": "DE12FS",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "email": "Procurement@derby.gov.uk",
+            "telephone": "01332 640768"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-LAE-DER",
+        "name": "DERBY CITY COUNCIL"
+      }
+    }
+  ]
+}

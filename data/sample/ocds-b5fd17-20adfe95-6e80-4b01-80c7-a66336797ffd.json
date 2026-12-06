@@ -1,0 +1,99 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-20adfe95-6e80-4b01-80c7-a66336797ffd",
+      "id": "02fa41e6-2df5-44d4-a12d-9204e822ea83-923307",
+      "language": "en",
+      "date": "2026-12-03T11:19:28Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "CF-3784800D0O000000rwimUAA",
+        "title": "Transitional Surge Beds Services",
+        "description": "Lincolnshire Community Health Services NHS Trust (LCHS) is seeking suitably qualified providers to deliver Transitional Surge Bed Services to support timely hospital discharge, improve patient flow and provide short-term care for patients who no longer require acute hospital treatment.\r\n\r\nThe service will provide appropriate bed-based care and support to facilitate recovery, promote independence and enable safe onward discharge arrangements.\r\n\r\nProviders will be required to meet applicable regulatory, clinical, operational and contractual requirements, as detailed in the service specification.\r\n\r\nAdditional information: \r\nTo express interest and participate in the tender, please register and apply via Atamis e-sourcing portal https://health-family.force.com/s/Welcome.\r\n\r\nShould Tenderers have any queries, or having problems using the portal, they should contact Helpdesk at:\r\n\r\nPhone: 0800 9956035\r\n\r\nE-mail: support-health@atamis.co.uk",
+        "datePublished": "2026-12-03T11:19:28Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "85100000",
+          "description": "Health services"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "region": "East Midlands",
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "procurementMethodDetails": "Other - ",
+        "tenderPeriod": {
+          "endDate": "2026-12-31T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-01-01T00:00:00Z",
+          "endDate": "2027-03-31T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": false,
+          "vcse": false
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/02fa41e6-2df5-44d4-a12d-9204e822ea83",
+            "datePublished": "2026-12-03T11:19:28Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "2",
+            "description": "2026-27 NHS Sub-Contract_Surge Beds",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/cb2c6e26-a48e-4657-bf8c-988c8b0f60bd",
+            "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          {
+            "id": "3",
+            "description": "Individual Placement Form_Appendix",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/74ee7550-304a-4558-95bb-42b7c406199d",
+            "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-340507",
+          "name": "Lincolnshire Community Health Services NHS Trust",
+          "identifier": {
+            "legalName": "Lincolnshire Community Health Services NHS Trust"
+          },
+          "address": {
+            "streetAddress": "Beech House, Waterside South",
+            "locality": "Lincoln",
+            "postalCode": "LN5 7JH",
+            "countryName": "GB"
+          },
+          "contactPoint": {
+            "name": "James Padden",
+            "email": "james.padden@nhs.net"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-340507",
+        "name": "Lincolnshire Community Health Services NHS Trust"
+      }
+    }
+  ]
+}

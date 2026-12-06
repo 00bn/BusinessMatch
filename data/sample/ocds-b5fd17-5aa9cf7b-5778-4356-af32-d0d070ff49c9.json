@@ -1,0 +1,112 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-5aa9cf7b-5778-4356-af32-d0d070ff49c9",
+      "id": "47b813e5-efbb-46cf-bdc2-312d91f38479-922135",
+      "language": "en",
+      "date": "2026-11-20T08:50:44Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "cbe64c80-cf14-45dd-9ea0-c2cfff3b43cc",
+        "title": "CA18704 - St Matthew's Primary School _ Luton",
+        "description": "St Matthew's Primary School is seeking an experienced, innovative, and customer-focused catering partner to deliver high-quality school meal services for our pupils and staff.\r\nLocated in the heart of Luton's historic Old Town, St Matthew's is a large and vibrant primary school with a diverse school community. We are committed to providing nutritious, enjoyable, and well-presented meals that support the health, wellbeing, and educational success of our pupils.\r\nWe are inviting expressions of interest from catering providers who can demonstrate:\r\n\u2022\tA strong track record of delivering successful school catering services.\r\n\u2022\tCommitment to providing fresh, nutritious, and balanced meals that meet or exceed School Food Standards.\r\n\u2022\tInnovative menu development that reflects the diversity of our school community and promotes healthy eating.\r\n\u2022\tExcellent customer service and engagement with pupils, staff, parents, and school leadership.\r\n\u2022\tEffective management of kitchen operations, staffing, food safety, and compliance requirements.\r\n\u2022\tInitiatives to increase meal uptake, particularly for Universal and Free School Meals.\r\n\u2022\tA commitment to sustainability, waste reduction, and responsible sourcing.\r\nThe successful contractor will work in partnership with the school to create a positive dining experience, encourage healthy lifestyle choices, and support the wider educational objectives of the school.\r\nSuppliers interested in this opportunity will be expected to demonstrate financial stability, relevant experience within the education sector, robust safeguarding practices, and the capability to deliver a high-quality catering service throughout the contract term.\r\nSt Matthew's Primary School looks forward to engaging with suppliers who share our vision of delivering exceptional food and service to our school community.\r\n\r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18704.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiquote.com then register and quote CA18704 as the reason for registration. \r\n\r\n Any queries please contact MultiQuote on 020 3920 8054.",
+        "datePublished": "2026-11-20T08:50:44Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "15894210",
+          "description": "School meals"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "LU2 0NJ"
+              },
+              {
+                "countryName": "British Oversea Territories"
+              },
+              {
+                "countryName": "Channel Islands"
+              },
+              {
+                "countryName": "Europe"
+              },
+              {
+                "countryName": "Isle of Man"
+              },
+              {
+                "countryName": "Rest of the World"
+              },
+              {
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 990000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure",
+        "tenderPeriod": {
+          "endDate": "2027-02-26T10:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-08-01T00:00:00+01:00",
+          "endDate": "2030-07-31T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "goods",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/47b813e5-efbb-46cf-bdc2-312d91f38479",
+            "datePublished": "2026-11-20T08:50:44Z",
+            "format": "text/html",
+            "language": "en"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-249801",
+          "name": "St Matthew's Primary School",
+          "identifier": {
+            "legalName": "St Matthew's Primary School"
+          },
+          "address": {
+            "streetAddress": "Wenlock Street",
+            "locality": "Luton",
+            "postalCode": "LU2 0NJ",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "email": "support@multiquote.com",
+            "telephone": "0151 482 9230"
+          },
+          "details": {
+            "url": "https://suppliers.multiquote.com"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-249801",
+        "name": "St Matthew's Primary School"
+      }
+    }
+  ]
+}

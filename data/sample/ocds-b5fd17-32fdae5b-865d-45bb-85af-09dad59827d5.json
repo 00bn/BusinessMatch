@@ -1,0 +1,113 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-32fdae5b-865d-45bb-85af-09dad59827d5",
+      "id": "f166d3f4-735c-4de2-b53a-dcb6a0f838ff-923228",
+      "language": "en",
+      "date": "2026-12-02T16:03:13Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "1d937dcc-f0cc-43c3-94ab-f1156f0f8270",
+        "title": "CA18772 - Building Cleaning contract for Twyford church of England Academies Trust",
+        "description": "Tender for new contract at all 4 of the Trust schools - \r\nTwyford C of E High School\r\nWilliam Perkin C of E High School\r\nAda Lovelace C of E High School\r\nEaling Fields High School\r\nAll schools in the Ealing / Acton area of London\r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18772.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiquote.com then register and quote CA18772 as the reason for registration. \r\n\r\n Any queries please contact MultiQuote on 020 3920 8054.",
+        "datePublished": "2026-12-02T16:03:13Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "90911200",
+          "description": "Building-cleaning services"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "W3 9PP"
+              },
+              {
+                "countryName": "British Oversea Territories"
+              },
+              {
+                "countryName": "Channel Islands"
+              },
+              {
+                "countryName": "Europe"
+              },
+              {
+                "countryName": "Isle of Man"
+              },
+              {
+                "countryName": "Rest of the World"
+              },
+              {
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 900000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure",
+        "tenderPeriod": {
+          "endDate": "2026-12-28T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-06-01T00:00:00+01:00",
+          "endDate": "2030-05-31T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/f166d3f4-735c-4de2-b53a-dcb6a0f838ff",
+            "datePublished": "2026-12-02T16:03:13Z",
+            "format": "text/html",
+            "language": "en"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-213312",
+          "name": "Twyford C of E Academies Trust",
+          "identifier": {
+            "legalName": "Twyford C of E Academies Trust"
+          },
+          "address": {
+            "streetAddress": "c/o Twyford C of E High School",
+            "locality": "Acton",
+            "postalCode": "W3 9PP",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "name": "Jonathan Whittle",
+            "email": "support@multiquote.com",
+            "telephone": "0151 482 9230"
+          },
+          "details": {
+            "url": "https://suppliers.multiquote.com"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-213312",
+        "name": "Twyford C of E Academies Trust"
+      }
+    }
+  ]
+}

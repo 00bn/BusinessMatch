@@ -1,0 +1,109 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-e17bc0bb-ba9c-4d32-b9a5-14196ab4b6c1",
+      "id": "8d8aca48-b9eb-4451-8deb-5f625558f810-923050",
+      "language": "en",
+      "date": "2026-12-01T14:55:37Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "eREQ1000955",
+        "title": "Tender for Outsourced Incontinence Services for the Gibraltar Health Authority",
+        "description": "Tender for the Supply, Storage, Dispensing and Distribution of Prescribed Incontinence Products to GHA Outpatients. Details contained within the tender documents.\r\n\r\nInterested economic operators may access and respond via HM Government of Gibraltar's Supplier Network Portal: https://hmgogsupplier.gibraltar.gov.gi\r\n\r\nAdditional information: Gibraltar does not participate in the Agreement on Government Procurement (GPA) under the World Trade Organization (WTO). The GHA therefore reserves the right to consider only those bids from eligible tenderers in Gibraltar, the UK, or a country or territory covered by a trade agreement extending to Gibraltar that contains relevant procurement provisions.",
+        "datePublished": "2026-12-01T14:55:37Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "33000000",
+          "description": "Medical equipments, pharmaceuticals and personal care products"
+        },
+        "additionalClassifications": [
+          {
+            "scheme": "CPV",
+            "id": "85142400",
+            "description": "Home delivery of incontinence products"
+          },
+          {
+            "scheme": "CPV",
+            "id": "85149000",
+            "description": "Pharmacy services"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "countryName": "Gibraltar"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 1000000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure (above threshold)",
+        "tenderPeriod": {
+          "endDate": "2027-01-11T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-04-01T00:00:00+01:00",
+          "endDate": "2032-03-31T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "goods",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/8d8aca48-b9eb-4451-8deb-5f625558f810",
+            "datePublished": "2026-12-01T14:55:37Z",
+            "format": "text/html",
+            "language": "en"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-SRS-sid4gov.cabinetoffice.gov.uk/Qcy76AyS",
+          "name": "HM Government of Gibraltar",
+          "identifier": {
+            "legalName": "HM Government of Gibraltar",
+            "scheme": "GB-SRS",
+            "id": "sid4gov.cabinetoffice.gov.uk/Qcy76AyS"
+          },
+          "address": {
+            "streetAddress": "St Bernard's Hospital, Harbour Views Road",
+            "locality": "Gibraltar",
+            "postalCode": "GX111AA",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "name": "Joelle Bagu",
+            "email": "procurement@gha.gi",
+            "telephone": "+35020072266"
+          },
+          "details": {
+            "url": "http://www.gha.gi"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-SRS-sid4gov.cabinetoffice.gov.uk/Qcy76AyS",
+        "name": "HM Government of Gibraltar"
+      }
+    }
+  ]
+}

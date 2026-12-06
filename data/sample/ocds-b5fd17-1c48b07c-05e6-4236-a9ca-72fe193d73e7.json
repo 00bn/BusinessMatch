@@ -1,0 +1,115 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-1c48b07c-05e6-4236-a9ca-72fe193d73e7",
+      "id": "087f566f-85e6-47b9-9842-59acd4cc0857-922807",
+      "language": "en",
+      "date": "2026-11-30T11:06:58Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "20261130110653-153032",
+        "title": "4d High Voltage Installation",
+        "description": "This tender is for the reopening of the Lot 4d High Voltage Installation, KBS Maritime invite submissions from bidders who are able to meet the requirements set out in the Procurement documents.",
+        "datePublished": "2026-11-30T11:06:58Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "45315400",
+          "description": "High voltage installation work"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "PO1 3LS"
+              },
+              {
+                "countryName": "British Oversea Territories"
+              },
+              {
+                "countryName": "Channel Islands"
+              },
+              {
+                "countryName": "Europe"
+              },
+              {
+                "countryName": "Isle of Man"
+              },
+              {
+                "countryName": "Rest of the World"
+              },
+              {
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure",
+        "tenderPeriod": {
+          "endDate": "2027-01-08T15:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-03-01T00:00:00Z",
+          "endDate": "2028-10-31T23:59:59Z"
+        },
+        "suitability": {
+          "sme": false,
+          "vcse": false
+        },
+        "mainProcurementCategory": "works",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/087f566f-85e6-47b9-9842-59acd4cc0857",
+            "datePublished": "2026-11-30T11:06:58Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "2",
+            "description": "Additional data",
+            "url": "https://uk.eu-supply.com/app/rfq/rwlentrance_s.asp?PID=111400&B=KBS"
+          },
+          {
+            "id": "3",
+            "description": "User / Company",
+            "url": "https://uk.eu-supply.com/ctm/Company/CompanyInformation/Index/153032"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-284339",
+          "name": "KBS Maritime Ltd",
+          "identifier": {
+            "legalName": "KBS Maritime Ltd"
+          },
+          "address": {
+            "streetAddress": "Victory Building, Room 233, The Parade, HM Naval Base",
+            "locality": "Portsmouth",
+            "postalCode": "PO1 3LS",
+            "countryName": "ENG"
+          },
+          "contactPoint": {
+            "name": "Dan Jackson",
+            "email": "scsystems@kbsmaritime.com"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-284339",
+        "name": "KBS Maritime Ltd"
+      }
+    }
+  ]
+}

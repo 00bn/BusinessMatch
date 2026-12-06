@@ -1,0 +1,91 @@
+# Controlled vocabulary for company profiling.
+# sector / activity / capability entries are matched against free-text company
+# descriptions via their match_terms; keyword entries are matched directly.
+
+sector:
+  - label: Construction
+    match_terms: [construction, building work, refurbishment, groundworks, civil engineering]
+  - label: Information Technology
+    match_terms: [it services, software, cloud, cyber, digital, it support, information technology]
+  - label: Facilities Management
+    match_terms: [facilities management, cleaning services, grounds maintenance, caretaking]
+  - label: Health and Social Care
+    match_terms: [healthcare, social care, nhs, care home, clinical, domiciliary care]
+  - label: Professional and Business Services
+    match_terms: [consultancy, professional services, advisory, accountancy, legal services]
+  - label: Education and Training
+    match_terms: [education, training provider, apprenticeship, schools, further education]
+  - label: Transport and Logistics
+    match_terms: [transport, logistics, haulage, fleet management, distribution]
+  - label: Environmental Services
+    match_terms: [waste management, recycling, environmental services, land remediation]
+  - label: Energy and Utilities
+    match_terms: [energy, utilities, renewable energy, solar, retrofit, decarbonisation]
+  - label: Creative and Digital Media
+    match_terms: [creative agency, digital media, marketing agency, design agency, branding]
+
+activity:
+  - label: Building construction and refurbishment
+    match_terms: [construction, refurbishment, fit-out, new build, renovation]
+  - label: Software development
+    match_terms: [software development, application development, bespoke software, web development]
+  - label: Cloud infrastructure and hosting
+    match_terms: [cloud infrastructure, cloud hosting, aws, azure, devops]
+  - label: Cleaning services
+    match_terms: [cleaning services, commercial cleaning, janitorial]
+  - label: Catering and hospitality
+    match_terms: [catering, hospitality services, food service]
+  - label: Security services
+    match_terms: [security services, manned guarding, cctv monitoring]
+  - label: Consultancy and advisory
+    match_terms: [consultancy, advisory services, strategic advice]
+  - label: Training and education delivery
+    match_terms: [training delivery, course provider, learning and development]
+  - label: Waste management
+    match_terms: [waste collection, waste management, recycling services]
+  - label: Highways maintenance
+    match_terms: [highways maintenance, road maintenance, street lighting]
+
+capability:
+  - label: ISO 27001 certified
+    match_terms: [iso 27001, iso27001]
+  - label: NHS framework approved
+    match_terms: [nhs framework, nhs supply chain]
+  - label: SME
+    match_terms: [sme, small business, micro business]
+  - label: Cyber Essentials Plus
+    match_terms: [cyber essentials plus, cyber essentials]
+  - label: Living Wage employer
+    match_terms: [living wage, real living wage]
+  - label: Disability Confident employer
+    match_terms: [disability confident]
+  - label: Social value reporting
+    match_terms: [social value, community benefit]
+  - label: Multi-site delivery
+    match_terms: [multi-site, national coverage, nationwide delivery]
+  - label: 24/7 support
+    match_terms: ["24/7", "24 hour support", round the clock]
+  - label: Welsh language services
+    match_terms: [welsh language, bilingual welsh]
+
+keyword:
+  - cloud
+  - cybersecurity
+  - data analytics
+  - construction
+  - refurbishment
+  - cleaning
+  - catering
+  - consultancy
+  - training
+  - highways
+  - waste
+  - healthcare
+  - social care
+  - procurement
+  - logistics
+  - facilities
+  - energy
+  - renewable
+  - digital
+  - software

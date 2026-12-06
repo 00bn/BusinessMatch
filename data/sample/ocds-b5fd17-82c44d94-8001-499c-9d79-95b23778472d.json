@@ -1,0 +1,113 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-82c44d94-8001-499c-9d79-95b23778472d",
+      "id": "6c832546-c5cf-4069-b13e-d3a8c72ec6c6-922627",
+      "language": "en",
+      "date": "2026-11-27T13:54:15Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "0cdc6c80-c4f9-40d8-b743-70b39bab8a5e",
+        "title": "CA18723 - Multidisciplinary Architectural and Design Team Services",
+        "description": "Birmingham Metropolitan College has selected and invited several suitably qualified architectural and multidisciplinary design practices to participate in this competitive tender process. Only organisations directly invited by the College may submit a tender for the provision of professional design services in connection with two internal refurbishment projects.\r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18723.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiquote.com then register and quote CA18723 as the reason for registration. \r\n\r\n Any queries please contact MultiQuote on 020 3920 8054.",
+        "datePublished": "2026-11-27T13:54:15Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "71220000",
+          "description": "Architectural design services"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "B4 7PS"
+              },
+              {
+                "countryName": "British Oversea Territories"
+              },
+              {
+                "countryName": "Channel Islands"
+              },
+              {
+                "countryName": "Europe"
+              },
+              {
+                "countryName": "Isle of Man"
+              },
+              {
+                "countryName": "Rest of the World"
+              },
+              {
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 150000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure",
+        "tenderPeriod": {
+          "endDate": "2026-12-11T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2026-12-21T00:00:00Z",
+          "endDate": "2027-09-30T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/6c832546-c5cf-4069-b13e-d3a8c72ec6c6",
+            "datePublished": "2026-11-27T13:54:15Z",
+            "format": "text/html",
+            "language": "en"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-213124",
+          "name": "BMet College",
+          "identifier": {
+            "legalName": "BMet College"
+          },
+          "address": {
+            "streetAddress": "Matthew Boulton Campus, Jennens Road",
+            "locality": "Birmingham",
+            "postalCode": "B4 7PS",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "name": "Dale Evans",
+            "email": "support@multiquote.com",
+            "telephone": "0151 482 9230"
+          },
+          "details": {
+            "url": "https://suppliers.multiquote.com"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-213124",
+        "name": "BMet College"
+      }
+    }
+  ]
+}

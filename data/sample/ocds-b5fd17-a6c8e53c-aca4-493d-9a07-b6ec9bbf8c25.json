@@ -1,0 +1,113 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-a6c8e53c-aca4-493d-9a07-b6ec9bbf8c25",
+      "id": "1f10908d-35e2-451d-8cfc-c18a6cca2182-923121",
+      "language": "en",
+      "date": "2026-12-02T10:06:20Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "4073b0f5-0541-4680-a941-bed98d81487b",
+        "title": "CA18768 - Grounds Maintenance Services for Lionheart Educational Trust",
+        "description": "Lionheart Educational Trust is seeking to appoint a suitably qualified and experienced contractor to deliver grounds maintenance services across its portfolio of schools in Leicestershire and Derbyshire. The contract will commence on 1 May 2027 for an initial period of three years, with the option to extend for up to two further one-year periods. The procurement is divided into three geographical Lots and suppliers may bid for one, multiple or all Lots. Services include grass cutting, sports pitch maintenance and marking, hedge and shrub maintenance, weed control, litter picking, pathway clearance and associated grounds maintenance activities\r\n\r\nIncludes Lots: \r\nLot 1: Lot A- South Hub\r\nLot 2: Lot B- North Hub \r\nLot 3: Lot C- Northwest & Derbyshire Hub \r\nLot 4: Lot D- Trust-Wide Provision\r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18768.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiquote.com then register and quote CA18768 as the reason for registration. \r\n\r\n Any queries please contact MultiQuote on 020 3920 8054.",
+        "datePublished": "2026-12-02T10:06:20Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "77314000",
+          "description": "Grounds maintenance services"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "LE1 6JL"
+              },
+              {
+                "countryName": "British Oversea Territories"
+              },
+              {
+                "countryName": "Channel Islands"
+              },
+              {
+                "countryName": "Europe"
+              },
+              {
+                "countryName": "Isle of Man"
+              },
+              {
+                "countryName": "Rest of the World"
+              },
+              {
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 800000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure",
+        "tenderPeriod": {
+          "endDate": "2027-01-15T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-05-01T00:00:00+01:00",
+          "endDate": "2030-04-30T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/1f10908d-35e2-451d-8cfc-c18a6cca2182",
+            "datePublished": "2026-12-02T10:06:20Z",
+            "format": "text/html",
+            "language": "en"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-256787",
+          "name": "Lionheart Educational Trust",
+          "identifier": {
+            "legalName": "Lionheart Educational Trust"
+          },
+          "address": {
+            "streetAddress": "Beauchamp City 6th Form, South Albion Street",
+            "locality": "Leicester",
+            "postalCode": "LE1 6JL",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "name": "Scarlett Roper",
+            "email": "support@multiquote.com",
+            "telephone": "0151 482 9230"
+          },
+          "details": {
+            "url": "https://suppliers.multiquote.com"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-256787",
+        "name": "Lionheart Educational Trust"
+      }
+    }
+  ]
+}

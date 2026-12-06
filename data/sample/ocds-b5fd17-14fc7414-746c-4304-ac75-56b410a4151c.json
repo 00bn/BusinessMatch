@@ -1,0 +1,132 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-14fc7414-746c-4304-ac75-56b410a4151c",
+      "id": "a45d9777-4ba5-4315-9a6e-99fb32b5b715-922633",
+      "language": "en",
+      "date": "2026-11-27T09:12:14Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "PFRU2-2025-866",
+        "title": "Procurement of Pipes and Fittings for the Installation and Repair of Water Supply and Firefighting Systems",
+        "description": "Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office.\r\nAs part of its project activities, PFRU-2 is seeking an organization to supply the Pipes and Fittings for the Installation and Repair of Water Supply and Firefighting Systems.\r\n\r\nPlease note the following important tender provisions:\r\n\u2022\tthe deadline for submitting proposals is December 15, 2026, at 15:00 Kyiv time;\r\n\u2022\tall questions regarding the tender conditions must be submitted no later than December 07, 2026, at 18:00 Kyiv time;\r\n\u2022\tPrice proposals must be submitted either in Ukrainian or English;\r\n\u2022\tAll tender-related communication must be conducted exclusively in writing via email at pfruprocurement@chemonics.com;\r\n\u2022\tThe PFRU-2 project is exempt from taxes, fees, and VAT in the partner country. Therefore, PFRU-2 will make payments for services excluding VAT;\r\n\u2022\tEmail for submitting proposals: pfruprocurement@chemonics.com;\r\n\u2022\tWhen sending proposals or inquiries via email, it is mandatory to include the tender number PFRU2-2025-866 in the email subject line.\r\n\r\nProposal Submission Instructions:\r\n\r\nITT_PFRU2-2025-866 - review the tender conditions;\r\nVolume 3_Terms of Reference - complete the document \uf0e0 sign the original scan/convert to PDF and sign electronically \uf0e0 submit the completed Excel file and the signed document as part of the proposal.\r\nAnnex 1 - complete either the English or Ukrainian version and sign the original and scan/convert to PDF and sign electronically and include it in the proposal submission.\r\n\r\nRegistration documents that follow the laws of your country must be part of the proposal.",
+        "datePublished": "2026-11-27T09:12:14Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "44163000",
+          "description": "Pipes and fittings"
+        },
+        "additionalClassifications": [
+          {
+            "scheme": "CPV",
+            "id": "44482200",
+            "description": "Fire hydrants"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "countryName": "Ukraine"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 1,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure (above threshold)",
+        "tenderPeriod": {
+          "endDate": "2026-12-15T15:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-01-14T19:00:00Z",
+          "endDate": "2028-01-15T18:59:59Z"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "goods",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/a45d9777-4ba5-4315-9a6e-99fb32b5b715",
+            "datePublished": "2026-11-27T09:12:14Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "2",
+            "documentType": "eligibilityCriteria",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/7f59eeb6-5c58-440f-99f6-84d95812bce1",
+            "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          {
+            "id": "3",
+            "documentType": "tenderNotice",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/cc06f504-b13f-41e3-819d-b903ae36acce",
+            "format": "application/pdf"
+          },
+          {
+            "id": "4",
+            "documentType": "procurementPlan",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/1d2c71fb-903d-4914-86b1-efbdbc969fd9",
+            "format": "application/zip"
+          },
+          {
+            "id": "5",
+            "documentType": "biddingDocuments",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/0f4f053f-c049-46b5-81ed-42267cd0eb22",
+            "format": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+          }
+        ]
+      },
+      "relatedProcesses": [
+        {
+          "id": "1",
+          "relationship": [
+            "parent"
+          ]
+        }
+      ],
+      "parties": [
+        {
+          "id": "GB-SRS-sid4gov.cabinetoffice.gov.uk/kg2DT6UE",
+          "name": "Chemonics International, Inc.",
+          "identifier": {
+            "legalName": "Chemonics International, Inc.",
+            "scheme": "GB-SRS",
+            "id": "sid4gov.cabinetoffice.gov.uk/kg2DT6UE"
+          },
+          "address": {
+            "streetAddress": "Ukraine",
+            "locality": "Kyiv",
+            "postalCode": "EC1M 5QL",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "name": "Anna Bachynska",
+            "email": "pfruprocurement@chemonics.com"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-SRS-sid4gov.cabinetoffice.gov.uk/kg2DT6UE",
+        "name": "Chemonics International, Inc."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/vite-env.d.ts","./src/components/layout.tsx","./src/components/matchtable.tsx","./src/components/pagination.tsx","./src/components/statcard.tsx","./src/components/tabs.tsx","./src/pages/companieslist.tsx","./src/pages/companyprofile.tsx","./src/pages/recommendations.tsx"],"version":"5.9.3"}

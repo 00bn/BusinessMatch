@@ -1,0 +1,112 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-90a0e308-598d-4406-a338-4d9b4780a3cc",
+      "id": "ca7bb534-1b4a-4e2a-b6fe-f6ba4e60126c-923241",
+      "language": "en",
+      "date": "2026-12-02T16:39:07Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "efd029c6-371d-4ced-bd76-5bfaed662502",
+        "title": "CA18773 - The Futures Trust - Grounds Maintenance",
+        "description": "The Futures Trust is looking for a single supplier to provide their Grounds Maintenance services provision.\r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18773.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiquote.com then register and quote CA18773 as the reason for registration. \r\n\r\n Any queries please contact MultiQuote on 020 3920 8054.",
+        "datePublished": "2026-12-02T16:39:07Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "77314000",
+          "description": "Grounds maintenance services"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "CV6 4GL"
+              },
+              {
+                "countryName": "British Oversea Territories"
+              },
+              {
+                "countryName": "Channel Islands"
+              },
+              {
+                "countryName": "Europe"
+              },
+              {
+                "countryName": "Isle of Man"
+              },
+              {
+                "countryName": "Rest of the World"
+              },
+              {
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 500000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure",
+        "tenderPeriod": {
+          "endDate": "2027-01-15T10:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-04-01T00:00:00+01:00",
+          "endDate": "2030-03-31T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/ca7bb534-1b4a-4e2a-b6fe-f6ba4e60126c",
+            "datePublished": "2026-12-02T16:39:07Z",
+            "format": "text/html",
+            "language": "en"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-197098",
+          "name": "The Futures Trust",
+          "identifier": {
+            "legalName": "The Futures Trust"
+          },
+          "address": {
+            "streetAddress": "c/o President Kennedy School, Rookery Lane",
+            "locality": "Coventry",
+            "postalCode": "CV6 4GL",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "email": "support@multiquote.com",
+            "telephone": "0151 482 9230"
+          },
+          "details": {
+            "url": "https://suppliers.multiquote.com"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-197098",
+        "name": "The Futures Trust"
+      }
+    }
+  ]
+}

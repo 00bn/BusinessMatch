@@ -1,0 +1,95 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-261c9bbf-9fb5-44f0-ac56-41fd838cb1ab",
+      "id": "c732e9fa-503d-4cbf-afe7-71f864d97fc2-923328",
+      "language": "en",
+      "date": "2026-12-03T12:27:50Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "684-2026",
+        "title": "Provision of Benefits Insurance Brokerage Services",
+        "description": "The Commonwealth Secretariat requires a suitably qualified benefits insurance broker to provide a full programme consultancy and ongoing management beyond annual renewals. Specifically:\r\na) Insurance renewal management across the Commonwealth Secretariat s' whole benefits insurance programme, with enough lead time and comparison market survey data to facilitate decision making.\r\nb) Administer the Staff Benefits policies listed in Section 6 of the ITT document, and to provide associated employee communication and engagement services.The contract will be for an initial term of three years, with the possibility of two additional one-year extensions (3+1+1)\r\n\r\nInterested parties must submit all documents as set out in the ITT document, no later than the return date of: Noon GMT on 18 January 2027 via the Secretariat's e-tendering system: https://in-tendhost.co.uk/thecommonwealth/aspx/Home.\r\n\r\nIn order to download the ITT documents interested parties must register/log into the Secretariat's e-tendering system: https://in-tendhost.co.uk/thecommonwealth/aspx/Home.\r\n\r\nNote: The supplier guidance document to registering on the e-procurement portal & if any issues arise during use of the portal is available on the Commonwealth Secretariat's tendering site https://tenders.thecommonwealth.org/aspx/BuyerProfiles  - and accessible to all pre-registration.\r\nIf you encounter any issues when registering on the Commonwealth Secretariat's e-tendering portal, please contact Customer Support at: email: Support@in-tend.co.uk /please cc: procurement@commonwealth.int\r\nAll clarification queries about this ITT must be submitted by 5 PM GMT on 7 December 2026 and only via the Commonwealth Secretariat's e-procurement portal: https://in-tendhost.co.uk/thecommonwealth/aspx/Home .",
+        "datePublished": "2026-12-03T12:27:50Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "66518000",
+          "description": "Insurance brokerage and agency services"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "region": "England",
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 500000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure (above threshold)",
+        "tenderPeriod": {
+          "endDate": "2027-01-18T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-05-03T00:00:00+01:00",
+          "endDate": "2032-05-02T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/c732e9fa-503d-4cbf-afe7-71f864d97fc2",
+            "datePublished": "2026-12-03T12:27:50Z",
+            "format": "text/html",
+            "language": "en"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-SRS-sid4gov.cabinetoffice.gov.uk/yD33925N",
+          "name": "Commonwealth Secretariat",
+          "identifier": {
+            "legalName": "Commonwealth Secretariat",
+            "scheme": "GB-SRS",
+            "id": "sid4gov.cabinetoffice.gov.uk/yD33925N"
+          },
+          "address": {
+            "streetAddress": "Marlborough House",
+            "locality": "LONDON",
+            "postalCode": "SW1Y5HX",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "name": "Monika Wasilewska",
+            "email": "m.wasilewska@commonwealth.int",
+            "telephone": "+44 20 7747 6125"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-SRS-sid4gov.cabinetoffice.gov.uk/yD33925N",
+        "name": "Commonwealth Secretariat"
+      }
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-c36b88b0-e8c6-47b6-9ee6-91f12100ad35",
+      "id": "3a7e224e-6913-40a9-9652-244e216b5f4f-923288",
+      "language": "en",
+      "date": "2026-12-03T10:16:47Z",
+      "tag": [
+        "tenderAmendment"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "KKn/30/11",
+        "title": "Tender of Clanfield Parish Council's Grounds Maintenance Contract",
+        "description": "Clanfield Parish Council is inviting tenders from suitably qualified and experienced contractors for the provision of grounds maintenance services across the Parish.\r\n\r\nThe four-year contract will run from: 1 April 2027 to 31 March 2031\r\n\r\nThe contract covers the maintenance of more than 20 hectares (50 acres) of Parish Council land, including:\r\n\r\n\u2022\tSports fields and recreation grounds\r\n\u2022\tPublic open spaces and village greens\r\n\u2022\tChildren's play areas\r\n\u2022\tAllotments\r\n\u2022\tVerges and amenity grass areas\r\n\u2022\tHedge cutting\r\n\u2022\tLandscaped areas\r\n\r\nThe Council is looking for a reliable and experienced contractor who can deliver a consistently high-quality service and help maintain our open spaces to a safe, attractive and environmentally responsible standard.\r\n\r\nFull tender documentation, specifications and details of how to submit a tender are available on the Council's website. \r\nSite visits can also be arranged by prior appointment.\r\n\r\nTender deadline: 15th January 2027\r\n\r\nWebsite: www.clanfield.pc.org.uk",
+        "datePublished": "2026-11-30T12:05:44Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "77300000",
+          "description": "Horticultural services"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "PO8 0YF"
+              }
+            ]
+          }
+        ],
+        "minValue": {
+          "amount": 120000,
+          "currency": "GBP"
+        },
+        "value": {
+          "amount": 180000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure (below threshold)",
+        "tenderPeriod": {
+          "endDate": "2027-01-15T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-04-01T00:00:00+01:00",
+          "endDate": "2031-03-31T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "goods",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/3a7e224e-6913-40a9-9652-244e216b5f4f",
+            "datePublished": "2026-11-30T12:05:44Z",
+            "dateModified": "2026-12-03T10:16:47Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "2",
+            "documentType": "biddingDocuments",
+            "description": "Grounds Maintenance Contract and Specification",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/f0086fe8-8cdf-492f-8f3a-19903d993b89",
+            "format": "application/pdf"
+          },
+          {
+            "id": "3",
+            "documentType": "biddingDocuments",
+            "description": "Covering letter",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/902efebb-cbfc-46cb-9dcf-00d6cace57b2",
+            "format": "application/pdf"
+          },
+          {
+            "id": "4",
+            "documentType": "biddingDocuments",
+            "description": "Annex 5 - Form of Tender",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/e6a6fe14-934e-44e9-a937-9fb90dd775d7",
+            "format": "application/pdf"
+          },
+          {
+            "id": "5",
+            "documentType": "biddingDocuments",
+            "description": "Annex 3 - Bona Fide Declaration Form",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/e53bb10a-53a3-45c3-915b-7e464b2bdaa0",
+            "format": "application/pdf"
+          },
+          {
+            "id": "6",
+            "documentType": "biddingDocuments",
+            "description": "Map - Wellhead",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/583c9492-02ea-43be-8b34-9f755f164e18",
+            "format": "application/pdf"
+          },
+          {
+            "id": "7",
+            "documentType": "biddingDocuments",
+            "description": "Map - South Lane and Sunderland Meadow",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/511eb355-f917-4ac9-84be-a9e20b2598a5",
+            "format": "application/pdf"
+          },
+          {
+            "id": "8",
+            "documentType": "biddingDocuments",
+            "description": "Map - Peel Park",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/ef3aa1ca-6548-4a4a-aadd-9d415aff6b54",
+            "format": "application/pdf"
+          },
+          {
+            "id": "9",
+            "documentType": "biddingDocuments",
+            "description": "Map - Overview of managed land",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/35d4a7cc-1246-4ea1-a707-f71bc63d9df4",
+            "format": "application/pdf"
+          },
+          {
+            "id": "10",
+            "documentType": "biddingDocuments",
+            "description": "Map - Endal Way and Storrington",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/31e3629f-8abd-4158-b21b-27e20440592f",
+            "format": "application/pdf"
+          },
+          {
+            "id": "11",
+            "documentType": "biddingDocuments",
+            "description": "Map - Duncton Road",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/13a7d557-e220-4755-8599-832a2e3d8962",
+            "format": "application/pdf"
+          },
+          {
+            "id": "12",
+            "documentType": "biddingDocuments",
+            "description": "Map - Down Farm Park",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/722d7ee2-fd23-4c8b-9645-641e7c06fd9a",
+            "format": "application/pdf"
+          },
+          {
+            "id": "13",
+            "documentType": "biddingDocuments",
+            "description": "Map - Chalton Green",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/4e4b7f0b-8f8f-4e08-9b86-3d8b7155d2ee",
+            "format": "application/pdf"
+          },
+          {
+            "id": "14",
+            "documentType": "biddingDocuments",
+            "description": "Annex 4 - Tender Prices Form",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/312c72ad-8684-4028-8249-f2b74550c41b",
+            "format": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+          },
+          {
+            "id": "15",
+            "documentType": "biddingDocuments",
+            "description": "Annex 2 - Draft Terms of Contract",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/854fc217-f183-4487-b235-bd89bf27a655",
+            "format": "application/pdf"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-SRS-supplierregistration.cabinetoffice.gov.uk/pjzt72TY",
+          "name": "Clanfield Parish Council",
+          "identifier": {
+            "legalName": "Clanfield Parish Council",
+            "scheme": "GB-SRS",
+            "id": "supplierregistration.cabinetoffice.gov.uk/pjzt72TY"
+          },
+          "address": {
+            "streetAddress": "Council Office, The Clanfield Centre, Clanfield",
+            "locality": "Waterlooville",
+            "postalCode": "PO8 0YF",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "name": "Katie Knowles",
+            "email": "clerk@clanfieldpc.org.uk",
+            "telephone": "02392571077"
+          },
+          "details": {
+            "url": "http://www.clanfieldpc.org.uk"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-SRS-supplierregistration.cabinetoffice.gov.uk/pjzt72TY",
+        "name": "Clanfield Parish Council"
+      }
+    }
+  ]
+}

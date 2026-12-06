@@ -1,0 +1,102 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-511318c7-4f9e-4fe5-93e8-e174ebfee1fb",
+      "id": "5ec94fa9-00b0-4308-a2aa-c265502526aa-922199",
+      "language": "en",
+      "date": "2026-11-20T14:06:21Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "20261120140616-104102",
+        "title": "Unit 6A and 6B Refurbishment - Trinity Market",
+        "description": "The Client is in the process of procuring a contractor for the refurbishment of one large unit into 2 smaller fully functioning catering units within Trinity Market, Hull, HU1 2JH, in accordance with relevant standards and specifications. This is to include creation of internal partition, builders works, installation of new sink and wash hand basins including hot and cold water and drainage, extension of gas supply and sub metering, alteration to existing electrical sockets, lighting and increasing power to the units to 3 phase.",
+        "datePublished": "2026-11-20T14:06:21Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "45000000",
+          "description": "Construction work"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "region": "Yorkshire and the Humber",
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure",
+        "tenderPeriod": {
+          "endDate": "2026-12-11T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2026-12-12T00:00:00Z",
+          "endDate": "2026-12-13T23:59:59Z"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "works",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/5ec94fa9-00b0-4308-a2aa-c265502526aa",
+            "datePublished": "2026-11-20T14:06:21Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "2",
+            "description": "Additional data",
+            "url": "https://uk.eu-supply.com/app/rfq/rwlentrance_s.asp?PID=111143&B=UK"
+          },
+          {
+            "id": "3",
+            "description": "User / Company",
+            "url": "https://uk.eu-supply.com/ctm/Company/CompanyInformation/Index/104102"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-188416",
+          "name": "Hull City Council",
+          "identifier": {
+            "legalName": "Hull City Council"
+          },
+          "address": {
+            "streetAddress": "The Guildhall, Alfred Gelder Street",
+            "locality": "Hull",
+            "postalCode": "HU1 2AA",
+            "countryName": "ENG"
+          },
+          "contactPoint": {
+            "name": "ISRAEL ADEPOJU",
+            "email": "israel.adepoju@hullcc.gov.uk",
+            "telephone": "+44 1482853320"
+          },
+          "details": {
+            "url": "https://www.hull.gov.uk/"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-188416",
+        "name": "Hull City Council"
+      }
+    }
+  ]
+}

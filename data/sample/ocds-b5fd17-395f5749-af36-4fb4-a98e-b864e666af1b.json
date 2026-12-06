@@ -1,0 +1,121 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-395f5749-af36-4fb4-a98e-b864e666af1b",
+      "id": "63fe71d2-7766-4567-9e62-058c7379cf54-922879",
+      "language": "en",
+      "date": "2026-11-30T14:34:08Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "DPS_MC002544",
+        "title": "DSP1 1453 Tamar Way Tree Works",
+        "description": "DSP1 1453 Tamar Way Tree Works\r\n\r\nAdditional information: \r\nhttps://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+        "datePublished": "2026-11-30T14:34:08Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "71000000",
+          "description": "Architectural, construction, engineering and inspection services"
+        },
+        "additionalClassifications": [
+          {
+            "scheme": "CPV",
+            "id": "71400000",
+            "description": "Urban planning and landscape architectural services"
+          },
+          {
+            "scheme": "CPV",
+            "id": "71410000",
+            "description": "Urban planning services"
+          },
+          {
+            "scheme": "CPV",
+            "id": "71420000",
+            "description": "Landscape architectural services"
+          },
+          {
+            "scheme": "CPV",
+            "id": "71421000",
+            "description": "Landscape gardening services"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "N17 9HF"
+              },
+              {
+                "region": "London",
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 90000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "selective",
+        "procurementMethodDetails": "Call-off from a dynamic purchasing system",
+        "tenderPeriod": {
+          "endDate": "2026-12-06T14:28:50Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-01-04T00:00:00Z",
+          "endDate": "2027-01-15T23:59:59Z"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/63fe71d2-7766-4567-9e62-058c7379cf54",
+            "datePublished": "2026-11-30T14:34:08Z",
+            "format": "text/html",
+            "language": "en"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-340427",
+          "name": "London Borough of Haringey",
+          "identifier": {
+            "legalName": "London Borough of Haringey"
+          },
+          "address": {
+            "streetAddress": "Tamar Way",
+            "locality": "London",
+            "postalCode": "N17 9HF",
+            "countryName": "UK"
+          },
+          "contactPoint": {
+            "name": "Pui Yi Lee",
+            "email": "lcp@haringey.gov.uk",
+            "telephone": "07837073563"
+          },
+          "details": {
+            "url": "https://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-340427",
+        "name": "London Borough of Haringey"
+      }
+    }
+  ]
+}

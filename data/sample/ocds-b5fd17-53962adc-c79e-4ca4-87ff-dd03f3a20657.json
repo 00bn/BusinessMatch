@@ -1,0 +1,97 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-53962adc-c79e-4ca4-87ff-dd03f3a20657",
+      "id": "137f9a53-bd10-4b46-bead-5d4dc6a7948b-923035",
+      "language": "en",
+      "date": "2026-12-01T13:20:02Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "BIP1082245042",
+        "title": "End of Tenancy Cleaning Service & Oversized Household Items Waste Disposal (Clean & Clearance)",
+        "description": "Clearsprings Ready Homes (CRH) is providing advance notice of an upcoming procurement opportunity for the provision of Cleaning Services and Oversized Household Items Waste Removal. CRH is seeking quotations from suitably experience suppliers to provide the following end of tenancy cleaning (which may include specialist biohazard cleaning) and non-hazardous household waste removal services across its properties. The requirement will include the cleaning of vacant accommodations following the end of a tenancy, together with the collection, removal, transportation and appropriate disposal or recycling of unwanted furniture, white goods, bed frames and other non-hazardous household waste. Electrical items will need compliant handling. All services must be undertaken safely efficient and in accordance with applicable legislation and environmental requirements.",
+        "datePublished": "2026-12-01T13:20:02Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "90000000",
+          "description": "Sewage, refuse, cleaning and environmental services"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "region": "East of England",
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 1,
+          "currency": "GBP"
+        },
+        "procurementMethodDetails": "",
+        "tenderPeriod": {
+          "endDate": "2026-12-31T00:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-02-22T00:00:00Z",
+          "endDate": "2029-01-31T23:59:59Z"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/137f9a53-bd10-4b46-bead-5d4dc6a7948b",
+            "datePublished": "2026-12-01T13:20:02Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "2",
+            "documentType": "tenderNotice",
+            "description": "Please follow this link to view the notice.",
+            "url": "https://www.delta-esourcing.com/tenders/UK-UK-Rayleigh:-Sewage-,-refuse-,-cleaning-,-and-environmental-services./FJZCTCK5HU"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-314230",
+          "name": "Clearsprings Group (Ready Homes)",
+          "identifier": {
+            "legalName": "Clearsprings Group (Ready Homes)"
+          },
+          "address": {
+            "streetAddress": "Registered office 26 Brook Road",
+            "locality": "Rayleigh",
+            "postalCode": "SS6 7XJ",
+            "countryName": "UK"
+          },
+          "contactPoint": {
+            "email": "crhtenders@clearsprings.co.uk",
+            "telephone": "+4400000000"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-314230",
+        "name": "Clearsprings Group (Ready Homes)"
+      }
+    }
+  ]
+}

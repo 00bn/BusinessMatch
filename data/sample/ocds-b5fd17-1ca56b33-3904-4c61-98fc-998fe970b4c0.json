@@ -1,0 +1,121 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-1ca56b33-3904-4c61-98fc-998fe970b4c0",
+      "id": "37fef88b-a605-4741-a575-e2aea77c5253-923070",
+      "language": "en",
+      "date": "2026-12-01T15:48:47Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "DPS_MC002548",
+        "title": "DSP1 1460  Tree Works",
+        "description": "DSP1 1460  Tree Works\r\n\r\nAdditional information: \r\nhttps://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/",
+        "datePublished": "2026-12-01T15:48:44Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "71000000",
+          "description": "Architectural, construction, engineering and inspection services"
+        },
+        "additionalClassifications": [
+          {
+            "scheme": "CPV",
+            "id": "71400000",
+            "description": "Urban planning and landscape architectural services"
+          },
+          {
+            "scheme": "CPV",
+            "id": "71410000",
+            "description": "Urban planning services"
+          },
+          {
+            "scheme": "CPV",
+            "id": "71420000",
+            "description": "Landscape architectural services"
+          },
+          {
+            "scheme": "CPV",
+            "id": "71421000",
+            "description": "Landscape gardening services"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "N22 6ES"
+              },
+              {
+                "region": "London",
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 90000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "selective",
+        "procurementMethodDetails": "Call-off from a dynamic purchasing system",
+        "tenderPeriod": {
+          "endDate": "2026-12-07T15:41:33Z"
+        },
+        "contractPeriod": {
+          "startDate": "2026-12-15T00:00:00Z",
+          "endDate": "2026-12-29T23:59:59Z"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/37fef88b-a605-4741-a575-e2aea77c5253",
+            "datePublished": "2026-12-01T15:48:44Z",
+            "format": "text/html",
+            "language": "en"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-340454",
+          "name": "London Borough of Haringey",
+          "identifier": {
+            "legalName": "London Borough of Haringey"
+          },
+          "address": {
+            "streetAddress": "Moselle Avenue",
+            "locality": "London",
+            "postalCode": "N22 6ES",
+            "countryName": "UK"
+          },
+          "contactPoint": {
+            "name": "Pui Yi Lee",
+            "email": "lcp@haringey.gov.uk",
+            "telephone": "07837073563"
+          },
+          "details": {
+            "url": "https://londonconstructionprogramme.co.uk/services/dynamic-purchasing-systems/"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-340454",
+        "name": "London Borough of Haringey"
+      }
+    }
+  ]
+}

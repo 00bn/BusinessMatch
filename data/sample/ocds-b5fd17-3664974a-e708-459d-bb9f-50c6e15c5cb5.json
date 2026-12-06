@@ -1,0 +1,109 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-3664974a-e708-459d-bb9f-50c6e15c5cb5",
+      "id": "767a7046-1385-4b94-be80-8ceb9214447f-922602",
+      "language": "en",
+      "date": "2026-11-27T12:30:38Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "WTC Back Lane",
+        "title": "Public Toilet Refurbishment",
+        "description": "Tenders are invited for the refurbishment of, public toilets, Back Lane car park, Winchcombe, Gloucestershire, GL54 5PZ.\r\n\r\nA tender specification and application documents can be obtained by contacting:\r\n\r\nThe Clerk, Winchcombe Town Council, Abbey Fields Community Centre, Back Lane, Winchcombe, GL54 5QH.\r\n01242 604087\r\nclerk@winchcombetowncouncil.co.uk\r\n\r\nTenders are to be submitted no later than 12noon on \r\nWednesday 20 January 2027.\r\n\r\nAny hard copy tenders should be in a sealed envelope marked \r\n'Private & Confidential - Tender Enclosed'.",
+        "datePublished": "2026-11-27T12:30:38Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "45262690",
+          "description": "Refurbishment of run-down buildings"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "GL54 5PZ"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 100000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "direct",
+        "procurementMethodDetails": "Single tender action (below threshold)",
+        "tenderPeriod": {
+          "endDate": "2027-01-20T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-03-01T00:00:00Z",
+          "endDate": "2027-05-30T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "goods",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/767a7046-1385-4b94-be80-8ceb9214447f",
+            "datePublished": "2026-11-27T12:30:38Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "2",
+            "documentType": "tenderNotice",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/c8ef4649-e6e5-45f9-a74b-06d43a753b86",
+            "format": "application/pdf"
+          },
+          {
+            "id": "3",
+            "documentType": "contractSummary",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/Attachment/4e7dffd1-e687-474f-a977-4be094807d88",
+            "format": "application/pdf"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-SRS-supplierregistration.cabinetoffice.gov.uk/WcFV2bV3",
+          "name": "Winchcombe Town Council",
+          "identifier": {
+            "legalName": "Winchcombe Town Council",
+            "scheme": "GB-SRS",
+            "id": "supplierregistration.cabinetoffice.gov.uk/WcFV2bV3"
+          },
+          "address": {
+            "streetAddress": "Back Lane",
+            "locality": "CHELTENHAM",
+            "postalCode": "GL545QH",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "name": "Leanne Clements",
+            "email": "clerk@winchcombetowncouncil.co.uk",
+            "telephone": "01242 604087"
+          },
+          "details": {
+            "url": "https://www.winchcombetowncouncil.gov.uk/"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-SRS-supplierregistration.cabinetoffice.gov.uk/WcFV2bV3",
+        "name": "Winchcombe Town Council"
+      }
+    }
+  ]
+}

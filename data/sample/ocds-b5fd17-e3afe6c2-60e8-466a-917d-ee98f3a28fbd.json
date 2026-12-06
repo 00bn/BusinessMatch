@@ -1,0 +1,134 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-e3afe6c2-60e8-466a-917d-ee98f3a28fbd",
+      "id": "00354f9b-c9f6-4cb3-aeac-c12047984d93-922646",
+      "language": "en",
+      "date": "2026-11-27T14:23:50Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "CCC001-DN596218-66348912",
+        "title": "21034 Social and Education transport Services Dynamic Purchasing System 2021 (DN559834)",
+        "description": "This DPS is for delivery of home to school and social care transport services. These will be for a range of client groups including pupils (to/from mainstream and special educational needs establishments), children's social care service users and adult social care service users. These services will be for the Authorities primarily, though other local authorities and public bodies within Cambridgeshire may also access services.\r\n\r\nThe DPS is part of the wider project to bring the transport services across the two Authorities together and give a consistent approach to service providers.\r\n\r\nOffering one Platform to service providers to bid for work for Home to School transport services both mainstream and SEND, Children's social care and Adult social care transport services across the County\r\n\r\nAdditional information: \r\nThe Dynamic Purchasing system has now moved to the Etendering portal - Sell2 Intend.\r\n\r\nIf you are interested, please register on our new Etendering Platform Sell2 Intend.\r\nhttps://sell2.in-tend.co.uk/cambridgeshire/home\r\nthere you can access the SETS DPS via the Cambridgeshire County Council company portal\r\nSearch for current tender opportunities - this procurement is named: '21034 Social and Education Transport Services DPS'\r\n\r\nNo applications or further competitions will be issued via the ProContract etendering portal for this DPS.\r\n\r\nPlease go to the Weblink provided and register on Sell2 Intend.",
+        "datePublished": "2021-08-31T12:56:59+01:00",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "60000000",
+          "description": "Transport services (excl. Waste transport)"
+        },
+        "additionalClassifications": [
+          {
+            "scheme": "CPV",
+            "id": "60140000",
+            "description": "Non-scheduled passenger transport"
+          },
+          {
+            "scheme": "CPV",
+            "id": "60180000",
+            "description": "Hire of goods-transport vehicles with driver"
+          },
+          {
+            "scheme": "CPV",
+            "id": "60130000",
+            "description": "Special-purpose road passenger-transport services"
+          },
+          {
+            "scheme": "CPV",
+            "id": "60150000",
+            "description": "Passenger transport by animal-drawn vehicles"
+          },
+          {
+            "scheme": "CPV",
+            "id": "60170000",
+            "description": "Hire of passenger transport vehicles with driver"
+          },
+          {
+            "scheme": "CPV",
+            "id": "60112000",
+            "description": "Public road transport services"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "region": "England",
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 300000000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "selective",
+        "procurementMethodDetails": "Restricted procedure (above threshold)",
+        "tenderPeriod": {
+          "endDate": "2029-02-23T17:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2029-02-24T00:00:00Z",
+          "endDate": "2029-02-25T23:59:59Z"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "8",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/00354f9b-c9f6-4cb3-aeac-c12047984d93",
+            "datePublished": "2021-08-31T12:56:59+01:00",
+            "dateModified": "2026-11-27T14:23:50Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "9",
+            "description": "Copy of the Find a Tender notice",
+            "url": "https://www.find-tender.service.gov.uk/Notice/112544-2026"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-188311",
+          "name": "Cambridgeshire County Council",
+          "identifier": {
+            "legalName": "Cambridgeshire County Council"
+          },
+          "address": {
+            "streetAddress": "New Shire Hall,, Alconbury Weald",
+            "locality": "Huntingdon",
+            "postalCode": "PE28 4YE",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "name": "Paul Tamanis-Laing",
+            "email": "paul.tamanis-laing@cambridgeshire.gov.uk",
+            "telephone": "07777123456"
+          },
+          "details": {
+            "url": "https://www.cambridgeshire.gov.uk/business/supplying-to-the-council"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-188311",
+        "name": "Cambridgeshire County Council"
+      }
+    }
+  ]
+}

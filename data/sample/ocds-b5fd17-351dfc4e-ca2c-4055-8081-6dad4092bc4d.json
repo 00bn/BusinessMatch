@@ -1,0 +1,148 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-351dfc4e-ca2c-4055-8081-6dad4092bc4d",
+      "id": "7c1cb99a-cfcf-4c81-90f3-fd2747f8b51b-923161",
+      "language": "en",
+      "date": "2026-12-02T12:20:04Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "C4N124457735",
+        "title": "Refurbishment and Reinstatement of Lynx Gymnastics",
+        "description": "The proposed project involves the refurbishment and modernisation of the existing gymnastics training centre, owned and managed by Lynx Gymnastics. The proposal is to reinstate and restore the gym to a functional state, which requires substantial reinstatement and refurbishments to rectify the damages done by the fire incident that took place in May 2026. The scheme retains the original structure, including the fa\u00e7ade, while the interior will be refurbished and re-planned. This includes minor internal structural alterations and improvements to accessibility. \r\n      Scope of Works Includes:\r\n      1. Phase A: Make Safe, Security and Enabling Works \r\n      2. Phase B: Fire Damage Removal and Decontamination \r\n      3. Phase C: Structural Repair and Strengthening \r\n      4. Phase D: Restoration of Building Envelope and internal finishes and fabrics\r\n      5. Phase E: Installation of Gymnastics-specific equipment (to be provided by the client)\r\n      6. Phase F: M&E and Plumbing Services\r\n      7. Phase G: Fire Safety Compliance and regulatory Upgrades\r\n\r\nAdditional information: As per the ITT this is a Prime Cost JCT Tender. Please submit costing based on target cost included within the ITT.\r\n        \r\n        Accompanied Site Visits: Site inspections at 70 Rabans Cl, Aylesbury HP19  8RS are strictly by prior appointment during the dates stipulated within the ITT. Contractors are strongly encouraged to inspect existing M&E incoming capacities, structural layouts, party-wall conditions, and external garden levels prior to submitting pricing.\r\n        \r\n        Unoccupied Site / DBS Exemption: The building is vacant and unoccupied; full site possession will transfer to the Principal Contractor under CDM Regulations 2015. Enhanced DBS clearance is NOT required for construction operatives.\r\n        \r\n        Clarifications (RFIs): All technical or commercial queries during the tender period must be submitted through this portal's messaging function or to the email address mentioned within the ITT.",
+        "datePublished": "2026-12-02T12:20:04Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "45213250",
+          "description": "Construction work for industrial buildings"
+        },
+        "additionalClassifications": [
+          {
+            "scheme": "CPV",
+            "id": "45212000",
+            "description": "Construction work for buildings relating to leisure, sports, culture, lodging and restaurants"
+          },
+          {
+            "scheme": "CPV",
+            "id": "44115800",
+            "description": "Building internal fittings"
+          },
+          {
+            "scheme": "CPV",
+            "id": "44115000",
+            "description": "Building fittings"
+          },
+          {
+            "scheme": "CPV",
+            "id": "45210000",
+            "description": "Building construction work"
+          },
+          {
+            "scheme": "CPV",
+            "id": "45453100",
+            "description": "Refurbishment work"
+          },
+          {
+            "scheme": "CPV",
+            "id": "45453000",
+            "description": "Overhaul and refurbishment work"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "countryName": "British Oversea Territories"
+              },
+              {
+                "countryName": "Channel Islands"
+              },
+              {
+                "countryName": "Europe"
+              },
+              {
+                "countryName": "Isle of Man"
+              },
+              {
+                "countryName": "Rest of the World"
+              },
+              {
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "minValue": {
+          "amount": 500000,
+          "currency": "GBP"
+        },
+        "value": {
+          "amount": 1000000,
+          "currency": "GBP"
+        },
+        "procurementMethodDetails": "",
+        "tenderPeriod": {
+          "endDate": "2026-12-09T14:26:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-01-04T00:00:00Z",
+          "endDate": "2027-06-30T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "works",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/7c1cb99a-cfcf-4c81-90f3-fd2747f8b51b",
+            "datePublished": "2026-12-02T12:20:04Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "2",
+            "documentType": "tenderNotice",
+            "description": "Please follow this link to view the notice.",
+            "url": "https://www.competefor.co.uk/business/viewOpportunityDetailsSupplier.html?id=124457737"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-340468",
+          "name": "SDMC Consultants Ltd",
+          "identifier": {
+            "legalName": "SDMC Consultants Ltd"
+          },
+          "address": {
+            "streetAddress": "1 Studio Court, Queensway, Bletchley",
+            "locality": "Milton Keynes",
+            "postalCode": "MK2 2DG",
+            "countryName": "UK"
+          },
+          "contactPoint": {
+            "name": "Rahul Singh",
+            "email": "info@sdmccon.co.uk",
+            "telephone": "01908489148"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-340468",
+        "name": "SDMC Consultants Ltd"
+      }
+    }
+  ]
+}

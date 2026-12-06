@@ -1,0 +1,120 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-5be5ee99-6425-40e9-9662-dab4dc9a0329",
+      "id": "ccfe63dc-e215-4e11-ad40-13b273ce56cf-922883",
+      "language": "en",
+      "date": "2026-11-30T14:54:12Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "bcc464ba-88d8-4d15-a8e8-00170801ffe1",
+        "title": "CA18731 - Yeovil College ITT for Hydrogen Production, Compression and Storage Facility",
+        "description": "Yeovil College Invitation To Tender for Hydrogen Production, Compression and Storage Facility including installation, testing, commissioning and operator training.\r\n\r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18731.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiquote.com then register and quote CA18731 as the reason for registration. \r\n\r\n Any queries please contact MultiQuote on 020 3920 8054.",
+        "datePublished": "2026-11-30T14:54:12Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "39162000",
+          "description": "Educational equipment"
+        },
+        "additionalClassifications": [
+          {
+            "scheme": "CPV",
+            "id": "42000000",
+            "description": "Industrial machinery"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "BA21 4DR"
+              },
+              {
+                "countryName": "British Oversea Territories"
+              },
+              {
+                "countryName": "Channel Islands"
+              },
+              {
+                "countryName": "Europe"
+              },
+              {
+                "countryName": "Isle of Man"
+              },
+              {
+                "countryName": "Rest of the World"
+              },
+              {
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 825000,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure",
+        "tenderPeriod": {
+          "endDate": "2026-12-14T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-01-05T00:00:00Z",
+          "endDate": "2027-06-04T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "goods",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/ccfe63dc-e215-4e11-ad40-13b273ce56cf",
+            "datePublished": "2026-11-30T14:54:12Z",
+            "format": "text/html",
+            "language": "en"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-69240",
+          "name": "Yeovil College",
+          "identifier": {
+            "legalName": "Yeovil College"
+          },
+          "address": {
+            "streetAddress": "Holland's Campus, Mudford Road",
+            "locality": "Yeovil",
+            "postalCode": "BA21 4DR",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "name": "Karen Buckley",
+            "email": "support@multiquote.com",
+            "telephone": "0151 482 9230"
+          },
+          "details": {
+            "url": "https://suppliers.multiquote.com"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-69240",
+        "name": "Yeovil College"
+      }
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-f08d251e-5e0f-4a8a-bd37-efae86293197",
+      "id": "5a2e26e8-1653-4c8e-bbb4-08d950892e1d-923122",
+      "language": "en",
+      "date": "2026-12-02T10:10:12Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "C4N124457278",
+        "title": "SMC JV - HS2 WWH 132kV Transformer procurement",
+        "description": "Executive Summary & Tender Overview**\r\n      Project: High Speed Two (HS2) Phase 1 - Route Wide HRS03 HV Power (Traction & Non-Traction)\r\n      Contractor: Siemens Mobility Costain JV (SMC JV) on behalf of HS2 (Employer)\r\n      Equipment: Power Transformer for Castle Bromwich BSP supplying traction power to the Washwood Heath Depot (supersedes previous spec HRS03-CSM-TEM-PR-000068).\r\n      Scope of Supply:\r\n      Design, manufacture, type tests, specified special tests, and Factory Acceptance Tests (FATs).\r\n      Supply of testing records, certificates, and delivery to the SMC JV facility (assumed South of Birmingham).\r\n      Provision of comprehensive documentation: installation/commissioning docs, O&M manuals, training manuals, and digital/as-built drawings.\r\n      Training: Allowance for 2 training sessions (up to 12 persons each, including \"train the trainer\").\r\n      \r\n      **Key Technical & Delivery Requirements**\r\n      Design & Drawings:\r\n      \r\n      Standard scheme design package required (Connection Diagram, Auxiliary Wiring Diagram, Datasheet, GA/Elevations, Bund Details, Rating Plate).\r\n      Integration with overall substation design and SMC JV design team.\r\n      As-built drawings incorporating HS2 AIMS database QR codes post-FAT.\r\n      Testing & Quality Assurance:\r\n      \r\n      Type test documents must be provided at the tender stage.\r\n      Supplier must produce digital Inspection and Testing Plans (ITPs) approved by SMC JV.\r\n      FAT schedule required; SMC JV / HS2 will witness testing. Any snag items must be closed with photo evidence prior to dispatch.\r\n      Logistics & Traceability:\r\n      \r\n      Equipment must be stored in controlled environmental conditions at the supplier facility prior to dispatch.\r\n      Vibration monitoring systems required during transit/delivery.\r\n      Full digital asset tracking via HS2 AIMS and QR codes linked to serial numbers, FAT sheets, as-built drawings, and O&M manuals.\r\n      Standards & Compliance:\r\n      \r\n      Complies with rigorous British/European standards (BS EN 50126 RAMS, BS EN 60076 Power Transformers, BS EN 50124 Insulation Coordination, etc.) and CSM Regulations.\r\n\r\nAdditional information: N/A",
+        "datePublished": "2026-12-02T10:10:12Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "31170000",
+          "description": "Transformers"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "countryName": "British Oversea Territories"
+              },
+              {
+                "countryName": "Channel Islands"
+              },
+              {
+                "countryName": "Europe"
+              },
+              {
+                "countryName": "Isle of Man"
+              },
+              {
+                "countryName": "Rest of the World"
+              },
+              {
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "minValue": {
+          "amount": 500000,
+          "currency": "GBP"
+        },
+        "value": {
+          "amount": 1000000,
+          "currency": "GBP"
+        },
+        "procurementMethodDetails": "",
+        "tenderPeriod": {
+          "endDate": "2026-12-15T13:45:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-03-01T00:00:00Z",
+          "endDate": "2027-04-01T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "goods",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/5a2e26e8-1653-4c8e-bbb4-08d950892e1d",
+            "datePublished": "2026-12-02T10:10:12Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "2",
+            "documentType": "tenderNotice",
+            "description": "Please follow this link to view the notice.",
+            "url": "https://www.competefor.co.uk/business/viewOpportunityDetailsSupplier.html?id=124457280"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-325210",
+          "name": "Costain Group PLC",
+          "identifier": {
+            "legalName": "Costain Group PLC"
+          },
+          "address": {
+            "streetAddress": "70 St. Mary Axe",
+            "locality": "London",
+            "postalCode": "EC3A8BE",
+            "countryName": "UK"
+          },
+          "contactPoint": {
+            "name": "David Smith",
+            "email": "procurement.smc@smcrailpower.co.uk",
+            "telephone": "+447921243727"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-325210",
+        "name": "Costain Group PLC"
+      }
+    }
+  ]
+}

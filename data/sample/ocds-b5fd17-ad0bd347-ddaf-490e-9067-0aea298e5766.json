@@ -1,0 +1,98 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-ad0bd347-ddaf-490e-9067-0aea298e5766",
+      "id": "db5babc0-ec68-4677-ad95-54886924ae12-923001",
+      "language": "en",
+      "date": "2026-12-01T11:10:06Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "BIP1087257568",
+        "title": "Deprivation of Liberty Safeguards Mental Health Assessment Service",
+        "description": "Kent County Council (KCC) are seeking to procure a  Deprivation of Liberty Safeguards (DoLS) Mental Health Assessment Service.\r\n      This opportunity seeks a supplier, who will work in conjunction with Kent DoLS Service, to arrange and complete these assessments, through the delivery of a DoLS Mental Health Assessment Service. The assessments must be undertaken by Section 12 doctors, who are also full members of the Royal College of Psychiatrists, and/or on the GMC Specialist Register as a specialist in psychiatry; and, where appropriate, those assessors must complete recommendations under the Mental Capacity Act.\r\n      KCC propose to begin mobilisation of the Service from April 2027, with a Service Commencement date of 1 May 2027.\r\n      The Service Contract is expected to be for 2 years, with a possible extension of up 2 years.",
+        "datePublished": "2026-12-01T11:10:06Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "85323000",
+          "description": "Community health services"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "region": "South East",
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 1095970,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure",
+        "tenderPeriod": {
+          "endDate": "2027-01-08T17:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-05-01T00:00:00+01:00",
+          "endDate": "2031-04-30T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": true
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/db5babc0-ec68-4677-ad95-54886924ae12",
+            "datePublished": "2026-12-01T11:10:06Z",
+            "format": "text/html",
+            "language": "en"
+          },
+          {
+            "id": "2",
+            "documentType": "tenderNotice",
+            "description": "Please follow this link to view the notice.",
+            "url": "https://www.delta-esourcing.com/tenders/UK-UK-Maidstone:-Community-health-services./58746275UE"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-327930",
+          "name": "Kent County Council",
+          "identifier": {
+            "legalName": "Kent County Council"
+          },
+          "address": {
+            "streetAddress": "Kent County Council | Sessions House, Maidstone",
+            "locality": "Maidstone",
+            "postalCode": "ME14 1XQ",
+            "countryName": "UK"
+          },
+          "contactPoint": {
+            "email": "cpd-peopleteam@kent.gov.uk",
+            "telephone": "+443000415011"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-327930",
+        "name": "Kent County Council"
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-99cd3eb8-0408-4b4a-8a19-a920d611d582",
+      "id": "f1d21bc7-48cf-45bc-970e-fba25511fa18-922592",
+      "language": "en",
+      "date": "2026-11-27T11:57:09Z",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "tender": {
+        "id": "49fa61d9-a231-4427-987e-795c176c05b9",
+        "title": "CA18750 - Marketing Partner Services",
+        "description": "The King's Trust is seeking a marketing agency to provide services as a partner on a new programme focused on mentoring of young people and engagement of Trusted Adults.\r\n\r\nTo access this competition: \r\n\r\nRegistered:\r\nLogin to https://suppliers.multiquote.com and view the opportunity CA18750.\r\n\r\nNot registered:\r\nVisit https://suppliers.multiquote.com then register and quote CA18750 as the reason for registration. \r\n\r\n Any queries please contact MultiQuote on 020 3920 8054.",
+        "datePublished": "2026-11-27T11:57:08Z",
+        "status": "active",
+        "classification": {
+          "scheme": "CPV",
+          "id": "79340000",
+          "description": "Advertising and marketing services"
+        },
+        "additionalClassifications": [
+          {
+            "scheme": "CPV",
+            "id": "79342100",
+            "description": "Direct marketing services"
+          },
+          {
+            "scheme": "CPV",
+            "id": "79342000",
+            "description": "Marketing services"
+          }
+        ],
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "postalCode": "SE1 8EG"
+              },
+              {
+                "countryName": "British Oversea Territories"
+              },
+              {
+                "countryName": "Channel Islands"
+              },
+              {
+                "countryName": "Europe"
+              },
+              {
+                "countryName": "Isle of Man"
+              },
+              {
+                "countryName": "Rest of the World"
+              },
+              {
+                "countryName": "United Kingdom"
+              }
+            ]
+          }
+        ],
+        "value": {
+          "amount": 738883,
+          "currency": "GBP"
+        },
+        "procurementMethod": "open",
+        "procurementMethodDetails": "Open procedure",
+        "tenderPeriod": {
+          "endDate": "2026-12-22T12:00:00Z"
+        },
+        "contractPeriod": {
+          "startDate": "2027-02-01T00:00:00Z",
+          "endDate": "2029-03-31T23:59:59+01:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        },
+        "mainProcurementCategory": "services",
+        "documents": [
+          {
+            "id": "1",
+            "documentType": "tenderNotice",
+            "description": "Opportunity notice on Contracts Finder",
+            "url": "https://www.contractsfinder.service.gov.uk/Notice/f1d21bc7-48cf-45bc-970e-fba25511fa18",
+            "datePublished": "2026-11-27T11:57:08Z",
+            "format": "text/html",
+            "language": "en"
+          }
+        ]
+      },
+      "parties": [
+        {
+          "id": "GB-CFS-312966",
+          "name": "The King's Trust",
+          "identifier": {
+            "legalName": "The King's Trust"
+          },
+          "address": {
+            "streetAddress": "The King's Trust South London Centre, 8 Glade Path",
+            "locality": "London",
+            "postalCode": "SE1 8EG",
+            "countryName": "England"
+          },
+          "contactPoint": {
+            "name": "Tim Knappett",
+            "email": "support@multiquote.com",
+            "telephone": "0151 482 9230"
+          },
+          "details": {
+            "url": "https://suppliers.multiquote.com"
+          },
+          "roles": [
+            "buyer"
+          ]
+        }
+      ],
+      "buyer": {
+        "id": "GB-CFS-312966",
+        "name": "The King's Trust"
+      }
+    }
+  ]
+}
