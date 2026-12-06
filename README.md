@@ -1,8 +1,5 @@
 ---
 title: BusinessMatch
-sdk: docker
-app_port: 7860
-pinned: false
 ---
 
 # BusinessMatch
@@ -12,8 +9,6 @@ Finder OCDS data, profiles a company, ranks open tenders against that profile
 (semantic + keyword baseline), and tracks shortlisted tenders through to a
 decision.
 
-See `CLAUDE.md` for the full project brief, repo layout, and conventions.
-(The YAML block at the top of this file is the Hugging Face Space config.)
 
 ## Run it locally
 
@@ -22,9 +17,7 @@ cp .env.example .env
 docker compose up --build
 ```
 
-- App: <http://localhost:7860>
-- Health check: <http://localhost:7860/health>
-- Postgres (pgvector): localhost:5432
+- App: <https://huggingface.co/spaces/OOBN/businessmatch>
 
 The image is the same one the Hugging Face Space runs. The MiniLM model is
 downloaded at build time at the revision locked in `matching/embeddings.py`
